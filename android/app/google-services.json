@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "767304995647",
+    "project_id": "latihan-flutter1-7a6dc",
+    "storage_bucket": "latihan-flutter1-7a6dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767304995647:android:be17446e38db423ac2798a",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "767304995647-1vrqni2ammif8n5i5g6rf0p6me06nla8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_app",
+            "certificate_hash": "a58906f1aaaebf8dbaf880e552d2f7f47b74bf3f"
+          }
+        },
+        {
+          "client_id": "767304995647-i2aoiehperkiphvbl91um8h46sfaf8fe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcL_EydVLugPfoKgUkowoO5kqmRH1gVcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "767304995647-i2aoiehperkiphvbl91um8h46sfaf8fe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
